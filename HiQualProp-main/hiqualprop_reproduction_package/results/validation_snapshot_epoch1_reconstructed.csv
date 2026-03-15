@@ -1,0 +1,2 @@
+model,split,epoch,eval_loss,eval_accuracy,eval_precision,eval_recall,eval_f1,eval_auc,eval_aps,eval_runtime,eval_samples_per_second,eval_steps_per_second
+bert-large-cased,validation,1.0,0.2782602608203888,0.8891891891891892,0.757201646090535,0.40618101545253865,0.5287356321839081,0.8850908405691438,0.6440285805356777,139.0934,21.281,21.281

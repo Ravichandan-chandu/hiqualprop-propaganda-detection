@@ -1,0 +1,45 @@
+
+--- a/full/classification_trainer.py
++++ b/full/classification_trainer.py
+@@
+-from datasets import load_dataset
++from datasets import load_dataset, Dataset, DatasetDict
+@@
+-            data_dict[seed] = load_dataset(...)
++            train_df = pd.read_csv(f"{path_dir}/data_train.csv")
++            val_df = pd.read_csv(f"{path_dir}/data_val.csv")
++            test_df = pd.read_csv(f"{path_dir}/data_test.csv")
++            data_dict[seed] = DatasetDict({
++                "train": Dataset.from_pandas(train_df, preserve_index=False),
++                "validation": Dataset.from_pandas(val_df, preserve_index=False),
++                "test": Dataset.from_pandas(test_df, preserve_index=False),
++            })
+@@
+-    def train_and_test(self, model, dataset):
++    def train_and_test(self, model, dataset, seed, plm):
+@@
+-        train_args = TrainingArguments(
+-            output_dir="{}/trainer".format(self.config["logging"]["path"]),
++        safe_plm = plm.replace("/", "_")
++        train_args = TrainingArguments(
++            output_dir="{}/trainer_{}_seed_{}".format(self.config["logging"]["path"], safe_plm, seed),
+             ...
+-            evaluation_strategy=IntervalStrategy.STEPS,
++            gradient_accumulation_steps=32,
++            fp16=torch.cuda.is_available(),
++            evaluation_strategy=IntervalStrategy.STEPS,
+             ...
++            report_to="none",
+         )
+@@
+-            probs = torch.nn.functional.softmax(torch.from_numpy(logits), dim=-1)
++            probs = torch.nn.functional.softmax(torch.from_numpy(logits).float(), dim=-1)
+@@
+-                results = self.train_and_test(copy.deepcopy(model), data)
++                results = self.train_and_test(copy.deepcopy(model), data, seed, plm)
+@@
+-                df_performance = df_performance.append(results, ignore_index=True)
++                df_performance = pd.concat([df_performance, pd.DataFrame([results])], ignore_index=True)
+@@
+-        df_performance.to_csv("{}/results_full_finetuning.csv".format(self.config["logging"]["path"], index=False))
++        df_performance.to_csv("{}/results_full_finetuning.csv".format(self.config["logging"]["path"]), index=False)

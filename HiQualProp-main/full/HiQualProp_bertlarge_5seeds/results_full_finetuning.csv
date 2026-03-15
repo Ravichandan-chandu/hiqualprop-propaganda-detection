@@ -1,0 +1,2 @@
+seed,model,train_data,author_features,test_loss,test_accuracy,test_precision,test_recall,test_f1,test_auc,test_aps,test_runtime,test_samples_per_second,test_steps_per_second
+123,bert-large-cased,HiQualProp,False,0.29292407631874084,0.887668918918919,0.6723646723646723,0.5203969128996693,0.5866998135487881,0.8676377471495831,0.641410457209939,271.2758,21.823,21.823

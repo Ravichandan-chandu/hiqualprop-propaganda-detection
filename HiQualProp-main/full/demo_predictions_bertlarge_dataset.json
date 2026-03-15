@@ -1,0 +1,82 @@
+[
+  {
+    "demo_id":1,
+    "text_normalized":"@USER ya right ? You study international relations but care nothing for a conflict that has brought the world closer to nuclear war than anytime in living memory .. Whatever .. I wish you nothing but a good life .",
+    "labels":0,
+    "pred_label":0,
+    "prob_0":0.9686692357,
+    "prob_1":0.0313307308,
+    "score":0.0313307308,
+    "correct":1
+  },
+  {
+    "demo_id":2,
+    "text_normalized":"@USER @USER @USER they probably did n't think they had to with their president being jewish and all . and the Russians bombing holocaust memorials and Synagogue grave yards in Ukraine ..",
+    "labels":0,
+    "pred_label":0,
+    "prob_0":0.6793187857,
+    "prob_1":0.3206812143,
+    "score":0.3206812143,
+    "correct":1
+  },
+  {
+    "demo_id":3,
+    "text_normalized":"How Trump 's Ukraine Call Led to His Impeachment New from wonderful ⁦ @USER ⁩ HTTPURL",
+    "labels":0,
+    "pred_label":0,
+    "prob_0":0.9872122407,
+    "prob_1":0.01278775,
+    "score":0.01278775,
+    "correct":1
+  },
+  {
+    "demo_id":4,
+    "text_normalized":"Today out in Hagerstown , more and more truckers with The People 's Convoy have complained about becoming sick with a bad cough . One streamer , “ OTR Survival , ” ended up going to an urgent care , and described the illness as getting “ hit by a bus . ”",
+    "labels":0,
+    "pred_label":0,
+    "prob_0":0.9759589434,
+    "prob_1":0.0240410641,
+    "score":0.0240410641,
+    "correct":1
+  },
+  {
+    "demo_id":5,
+    "text_normalized":"A chance to destroy american arrogance HTTPURL",
+    "labels":1,
+    "pred_label":0,
+    "prob_0":0.9767333269,
+    "prob_1":0.0232665986,
+    "score":0.0232665986,
+    "correct":0
+  },
+  {
+    "demo_id":6,
+    "text_normalized":"@USER @USER @USER @USER the Ukrainian Nazis are too cowardly for a full-fledged war . The Russian Army destroyed the Ukrainian Nazi SS division \" Galicia \" in a few days .",
+    "labels":1,
+    "pred_label":1,
+    "prob_0":0.2852737606,
+    "prob_1":0.7147262692,
+    "score":0.7147262692,
+    "correct":1
+  },
+  {
+    "demo_id":7,
+    "text_normalized":"@USER @USER @USER When USA invaded countries ( too many to mention ) no USA media was banned or sanctioned . USA politicians held press conferences on fake WMD weapons in Iraq . We need to hear both sides to understand the conflict",
+    "labels":1,
+    "pred_label":1,
+    "prob_0":0.4179539382,
+    "prob_1":0.582046032,
+    "score":0.582046032,
+    "correct":1
+  },
+  {
+    "demo_id":8,
+    "text_normalized":"Ik propaganda goes both ways . I sift through it all day and I 'm not blind to it . The pro Ukrainian side just seems to completely buy it and dismiss proof like this . HTTPURL",
+    "labels":1,
+    "pred_label":0,
+    "prob_0":0.6781620383,
+    "prob_1":0.3218379915,
+    "score":0.3218379915,
+    "correct":0
+  }
+]
